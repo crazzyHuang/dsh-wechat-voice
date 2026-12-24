@@ -1,0 +1,55 @@
+{
+  "name": "@crazzyhuang/dsh-wechat-voice",
+  "version": "0.1.0",
+  "description": "微信式语音消息：按住说话，松开自动转写并发送，可回放语音气泡。",
+  "author": "crazzyHuang",
+  "license": "MIT",
+  "homepage": "https://github.com/crazzyHuang/dsh-wechat-voice#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/crazzyHuang/dsh-wechat-voice.git"
+  },
+  "bugs": {
+    "url": "https://github.com/crazzyHuang/dsh-wechat-voice/issues"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "dsh-plugin.naming.json",
+    "README.md"
+  ],
+  "scripts": {
+    "check": "node --check lib/client.js && node --check lib/index.js",
+    "test": "node tests/host.test.mjs"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "voice",
+    "voice-message",
+    "speech-to-text",
+    "wechat"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    },
+    "manifestVersion": 1
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.1 <0.4.0",
+    "node": ">=20"
+  }
+}

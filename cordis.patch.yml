@@ -1,0 +1,6 @@
+# Bundle patch for @crazzyhuang/dsh-wechat-voice.
+# The host half serves the authenticated voice-audio read route; the client
+# half registers the microphone button and the voice-message chat renderer.
+- insert:
+    - id: crazzyhuang-wechat-voice
+      name: '@crazzyhuang/dsh-wechat-voice'
